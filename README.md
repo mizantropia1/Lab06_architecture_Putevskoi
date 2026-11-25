@@ -1,0 +1,1 @@
+# Lab06_architecture_Putevskoi
